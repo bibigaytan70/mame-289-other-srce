@@ -162,7 +162,7 @@ else # MSYSTEM
 # the registry instead.
 OSARCH := $(shell reg query "HKLM\System\CurrentControlSet\Control\Session Manager\Environment" -v PROCESSOR_ARCHITECTURE)
 ifneq ($(findstring ARM64,$(OSARCH)),)
-PLATFORM := arm64
+PLATFORM := arm
 else # OSARCH
 PLATFORM := x86
 endif # OSARCH
