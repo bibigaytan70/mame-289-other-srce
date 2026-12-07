@@ -480,15 +480,16 @@ function toolchain(_buildDir, _subDir)
 
 	configuration { "android-arm" }
 			buildoptions {
-				"--target=armv7-none-linux-android" .. androidApiLevel,
+				"--target=armv7a-linux-androideabid" .. androidApiLevel,
 				"-march=armv7-a",
 				"-mfloat-abi=softfp",
 				"-mfpu=neon",
 				"-mthumb",
 			}
 			linkoptions {
-				"--target=armv7-none-linux-android" .. androidApiLevel,
+				"--target=armv7a-linux-androideabi" .. androidApiLevel,
 				"-march=armv7-a",
+		"-Wl,--reduce-memory-overheads"
 			}
 
 	configuration { "android-arm64" }
